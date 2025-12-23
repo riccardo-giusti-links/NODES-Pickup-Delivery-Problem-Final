@@ -1,0 +1,226 @@
+source,target,length
+Argentera,Argentera,0.0
+Argentera,Bersezio,254.78397128484855
+Argentera,Pietraporzio,8630.53015245654
+Argentera,Pianche,17240.781753434945
+Argentera,Sambuco,12832.283058111152
+Argentera,Bagni di Vinadio,20785.21587468927
+Argentera,Roviera,20805.459211160563
+Argentera,Goletta Sottana,25080.710264043133
+Argentera,Forani,28640.22042859701
+Argentera,Perdioni,30165.759230777032
+Argentera,Fontan,31074.820627308043
+Argentera,Ospitalieri,33348.99215195491
+Argentera,Festiona,36870.95440633597
+Argentera,Maigre,40075.220483414276
+Argentera,Demonte,32640.477766917327
+Bersezio,Argentera,254.78397128484855
+Bersezio,Bersezio,0.0
+Bersezio,Pietraporzio,8461.080932112869
+Bersezio,Pianche,17071.332533091274
+Bersezio,Sambuco,12662.83383776748
+Bersezio,Bagni di Vinadio,20615.7666543456
+Bersezio,Roviera,20636.009990816892
+Bersezio,Goletta Sottana,24911.261043699462
+Bersezio,Forani,28470.77120825334
+Bersezio,Perdioni,29996.31001043336
+Bersezio,Fontan,30905.371406964372
+Bersezio,Ospitalieri,33179.542931611235
+Bersezio,Festiona,36701.5051859923
+Bersezio,Maigre,39905.77126307061
+Bersezio,Demonte,32471.028546573656
+Pietraporzio,Argentera,8630.53015245654
+Pietraporzio,Bersezio,8461.080932112869
+Pietraporzio,Pietraporzio,0.0
+Pietraporzio,Pianche,8810.05841503535
+Pietraporzio,Sambuco,4401.559719711551
+Pietraporzio,Bagni di Vinadio,12306.7463178578
+Pietraporzio,Roviera,12374.735872760966
+Pietraporzio,Goletta Sottana,16649.98692564353
+Pietraporzio,Forani,20209.49709019741
+Pietraporzio,Perdioni,21735.03589237743
+Pietraporzio,Fontan,22644.09728890844
+Pietraporzio,Ospitalieri,24918.268813555307
+Pietraporzio,Festiona,28440.23106793637
+Pietraporzio,Maigre,31644.497145014677
+Pietraporzio,Demonte,24209.754428517732
+Pianche,Argentera,17240.78175343495
+Pianche,Bersezio,17071.33253309128
+Pianche,Pietraporzio,8810.058415035348
+Pianche,Pianche,0.0
+Pianche,Sambuco,5174.196482956125
+Pianche,Bagni di Vinadio,4706.7129914384595
+Pianche,Roviera,3801.8299572052397
+Pianche,Goletta Sottana,8077.081010087806
+Pianche,Forani,11636.591174641675
+Pianche,Perdioni,13162.129976821696
+Pianche,Fontan,14071.191373352713
+Pianche,Ospitalieri,16345.362897999577
+Pianche,Festiona,19867.325152380636
+Pianche,Maigre,23071.59122945894
+Pianche,Demonte,15636.848512961995
+Sambuco,Argentera,12832.283058111154
+Sambuco,Bersezio,12662.83383776748
+Sambuco,Pietraporzio,4401.55971971155
+Sambuco,Pianche,5174.196482956125
+Sambuco,Sambuco,0.0
+Sambuco,Bagni di Vinadio,9880.909061944347
+Sambuco,Roviera,8738.873940681742
+Sambuco,Goletta Sottana,13014.12499356431
+Sambuco,Forani,16573.63515811818
+Sambuco,Perdioni,18099.1739602982
+Sambuco,Fontan,19008.235356829213
+Sambuco,Ospitalieri,21282.40688147608
+Sambuco,Festiona,24804.36913585714
+Sambuco,Maigre,28008.63521293545
+Sambuco,Demonte,20573.892496438504
+Bagni di Vinadio,Argentera,20785.21587468928
+Bagni di Vinadio,Bersezio,20615.76665434561
+Bagni di Vinadio,Pietraporzio,12306.746317857798
+Bagni di Vinadio,Pianche,4706.71299143846
+Bagni di Vinadio,Sambuco,9880.909061944345
+Bagni di Vinadio,Bagni di Vinadio,0.0
+Bagni di Vinadio,Roviera,8508.542536193461
+Bagni di Vinadio,Goletta Sottana,12783.793589076031
+Bagni di Vinadio,Forani,16343.303753629902
+Bagni di Vinadio,Perdioni,17868.842555809922
+Bagni di Vinadio,Fontan,18777.903952340934
+Bagni di Vinadio,Ospitalieri,21052.0754769878
+Bagni di Vinadio,Festiona,24574.037731368862
+Bagni di Vinadio,Maigre,27778.303808447166
+Bagni di Vinadio,Demonte,20343.56109195022
+Roviera,Argentera,20805.45921116057
+Roviera,Bersezio,20636.009990816903
+Roviera,Pietraporzio,12374.735872760966
+Roviera,Pianche,3801.8299572052397
+Roviera,Sambuco,8738.87394068174
+Roviera,Bagni di Vinadio,8508.542536193461
+Roviera,Roviera,0.0
+Roviera,Goletta Sottana,4725.057575331575
+Roviera,Forani,8284.567739885446
+Roviera,Perdioni,9810.106542065467
+Roviera,Fontan,10719.167938596484
+Roviera,Ospitalieri,12993.339463243348
+Roviera,Festiona,16515.301717624403
+Roviera,Maigre,20112.195830457396
+Roviera,Demonte,12774.876654531286
+Goletta Sottana,Argentera,25080.710264043144
+Goletta Sottana,Bersezio,24911.261043699476
+Goletta Sottana,Pietraporzio,16649.986925643534
+Goletta Sottana,Pianche,8077.081010087808
+Goletta Sottana,Sambuco,13014.12499356431
+Goletta Sottana,Bagni di Vinadio,12783.79358907603
+Goletta Sottana,Roviera,4725.057575331575
+Goletta Sottana,Goletta Sottana,0.0
+Goletta Sottana,Forani,3646.255827677473
+Goletta Sottana,Perdioni,5171.794629857493
+Goletta Sottana,Fontan,6080.856026388508
+Goletta Sottana,Ospitalieri,8355.027551035375
+Goletta Sottana,Festiona,11876.98980541643
+Goletta Sottana,Maigre,15473.883918249425
+Goletta Sottana,Demonte,8291.758739488832
+Forani,Argentera,28640.22042859701
+Forani,Bersezio,28470.771208253344
+Forani,Pietraporzio,20209.4970901974
+Forani,Pianche,11636.591174641682
+Forani,Sambuco,16573.63515811818
+Forani,Bagni di Vinadio,16343.303753629903
+Forani,Roviera,8284.567739885446
+Forani,Goletta Sottana,3646.2558276774735
+Forani,Forani,0.0
+Forani,Perdioni,1525.5417891638976
+Forani,Fontan,2434.603185694912
+Forani,Ospitalieri,4708.774710341777
+Forani,Festiona,8230.736964722832
+Forani,Maigre,11827.631077555825
+Forani,Demonte,4645.505898795233
+Perdioni,Argentera,30165.75923077703
+Perdioni,Bersezio,29996.31001043336
+Perdioni,Pietraporzio,21735.03589237742
+Perdioni,Pianche,13162.1299768217
+Perdioni,Sambuco,18099.173960298198
+Perdioni,Bagni di Vinadio,17868.84255580992
+Perdioni,Roviera,9810.106542065469
+Perdioni,Goletta Sottana,5171.794629857494
+Perdioni,Forani,1525.5417891638974
+Perdioni,Perdioni,0.0
+Perdioni,Fontan,1218.6085536103221
+Perdioni,Ospitalieri,3492.780078257187
+Perdioni,Festiona,7014.74233263824
+Perdioni,Maigre,10611.636445471235
+Perdioni,Demonte,3429.5112667106446
+Fontan,Argentera,31074.820627308047
+Fontan,Bersezio,30905.37140696438
+Fontan,Pietraporzio,22644.097288908437
+Fontan,Pianche,14071.191373352718
+Fontan,Sambuco,19008.235356829216
+Fontan,Bagni di Vinadio,18777.903952340937
+Fontan,Roviera,10719.167938596484
+Fontan,Goletta Sottana,6080.856026388509
+Fontan,Forani,2434.603185694912
+Fontan,Perdioni,1218.6085536103221
+Fontan,Fontan,0.0
+Fontan,Ospitalieri,2274.1735216325337
+Fontan,Festiona,5796.135776013586
+Fontan,Maigre,9393.02988884658
+Fontan,Demonte,2364.137791471718
+Ospitalieri,Argentera,33348.99215195491
+Ospitalieri,Bersezio,33179.54293161125
+Ospitalieri,Pietraporzio,24918.268813555303
+Ospitalieri,Pianche,16345.362897999585
+Ospitalieri,Sambuco,21282.406881476083
+Ospitalieri,Bagni di Vinadio,21052.0754769878
+Ospitalieri,Roviera,12993.33946324335
+Ospitalieri,Goletta Sottana,8355.027551035375
+Ospitalieri,Forani,4708.774710341777
+Ospitalieri,Perdioni,3492.7800782571876
+Ospitalieri,Fontan,2274.1735216325337
+Ospitalieri,Ospitalieri,0.0
+Ospitalieri,Festiona,3521.962379333725
+Ospitalieri,Maigre,7118.856492166718
+Ospitalieri,Demonte,2489.9769637137238
+Festiona,Argentera,36870.95440633596
+Festiona,Bersezio,36701.5051859923
+Festiona,Pietraporzio,28440.231067936358
+Festiona,Pianche,19867.325152380632
+Festiona,Sambuco,24804.369135857138
+Festiona,Bagni di Vinadio,24574.03773136885
+Festiona,Roviera,16515.3017176244
+Festiona,Goletta Sottana,11876.989805416426
+Festiona,Forani,8230.73696472283
+Festiona,Perdioni,7014.7423326382395
+Festiona,Fontan,5796.135776013586
+Festiona,Ospitalieri,3521.9623793337246
+Festiona,Festiona,0.0
+Festiona,Maigre,4248.918045887332
+Festiona,Demonte,5120.476011988997
+Maigre,Argentera,40075.22048341426
+Maigre,Bersezio,39905.7712630706
+Maigre,Pietraporzio,31644.497145014662
+Maigre,Pianche,23071.591229458936
+Maigre,Sambuco,28008.63521293544
+Maigre,Bagni di Vinadio,27778.303808447155
+Maigre,Roviera,20112.195830457393
+Maigre,Goletta Sottana,15473.883918249423
+Maigre,Forani,11827.631077555827
+Maigre,Perdioni,10611.636445471235
+Maigre,Fontan,9393.029888846582
+Maigre,Ospitalieri,7118.856492166718
+Maigre,Festiona,4248.918045887332
+Maigre,Maigre,0.0
+Maigre,Demonte,7444.887816119474
+Demonte,Argentera,32640.47776691733
+Demonte,Bersezio,32471.028546573663
+Demonte,Pietraporzio,24209.75442851772
+Demonte,Pianche,15636.848512962002
+Demonte,Sambuco,20573.8924964385
+Demonte,Bagni di Vinadio,20343.56109195022
+Demonte,Roviera,12774.876654531294
+Demonte,Goletta Sottana,8291.75873948883
+Demonte,Forani,4645.505898795233
+Demonte,Perdioni,3429.511266710644
+Demonte,Fontan,2364.1377914717173
+Demonte,Ospitalieri,2489.9769637137238
+Demonte,Festiona,5120.476011988995
+Demonte,Maigre,7444.887816119475
+Demonte,Demonte,0.0
